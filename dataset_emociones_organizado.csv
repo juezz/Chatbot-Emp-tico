@@ -1,0 +1,219 @@
+﻿ID,Emoción,Texto
+1,Enojo,Estoy cansado de que no valoren mi esfuerzo.
+2,Enojo,Me molesta que siempre me interrumpan cuando hablo.
+3,Enojo,No entiendo por qué la gente no respeta a los demás.
+4,Enojo,Siento una rabia interna que no puedo controlar.
+5,Enojo,Me frustra que las cosas no salgan como planeo.
+6,Enojo,Estoy harto de que me culpen por todo.
+7,Enojo,No soporto que me ignoren.
+8,Enojo,Me enojo cuando no me escuchan.
+9,Enojo,Me saca de quicio que me mientan.
+10,Enojo,No entiendo por qué todo el mundo es tan injusto.
+11,Enojo,Estoy molesto con cómo me trataron.
+12,Enojo,Cada día tengo menos paciencia.
+13,Enojo,No puedo soportar la falta de respeto.
+14,Enojo,Me hierve la sangre cuando no cumplen su palabra.
+15,Enojo,No soporto la hipocresía.
+16,Enojo,Estoy irritado por todo lo que está pasando.
+17,Enojo,Siento enojo hasta por cosas pequeñas últimamente.
+18,Enojo,No puedo calmarme cuando algo me sale mal.
+19,Enojo,Me da rabia cuando no me entienden.
+20,Enojo,No quiero hablar con nadie cuando estoy enojado.
+21,Enojo,Siento que todo el mundo me saca de quicio.
+22,Enojo,No aguanto que me hablen mal sin razón.
+23,Enojo,Odio cuando me hacen perder el tiempo.
+24,Enojo,Estoy furioso por cómo se dieron las cosas.
+25,Enojo,No entiendo por qué la gente es tan egoísta.
+26,Enojo,Estoy a punto de explotar del enojo.
+27,Enojo,Cada vez me cuesta más controlarme.
+28,Enojo,No soporto que se burlen de mí.
+29,Enojo,Me molesta que me comparen con otros.
+30,Enojo,Odio cuando me contradicen sin saber.
+31,Enojo,Estoy frustrado con todo lo que pasa a mi alrededor.
+32,Enojo,Me siento muy irritado por pequeñas cosas.
+33,Enojo,Estoy cansado de ser paciente.
+34,Enojo,Siento rabia cuando no me toman en serio.
+35,Enojo,Me molesta que no reconozcan mi trabajo.
+36,Enojo,No puedo fingir que todo está bien cuando estoy enojado.
+37,Enojo,Estoy molesto conmigo mismo.
+38,Enojo,Siento ira contenida que no sé expresar.
+39,Enojo,Odio cuando me dicen que me calme.
+40,Enojo,Estoy enfadado con la situación.
+41,Enojo,No entiendo cómo pueden ser tan indiferentes.
+42,Enojo,Me fastidia tener que repetir las cosas.
+43,Enojo,No puedo evitar explotar a veces.
+44,Enojo,Me irrita cuando no me dan la razón.
+45,Enojo,Estoy molesto porque no me cumplen lo prometido.
+46,Enojo,Me enoja ver tanta injusticia.
+47,Enojo,No quiero ver a nadie ahora mismo.
+48,Enojo,Siento que nadie respeta mis límites.
+49,Enojo,Me da rabia que me hagan quedar mal.
+50,Enojo,No puedo calmarme fácilmente.
+51,Enojo,Estoy frustrado con mi entorno.
+52,Enojo,Siento que pierdo el control cuando discuto.
+53,Enojo,Me enoja cuando me mienten en la cara.
+54,Enojo,Odio sentirme impotente.
+55,Enojo,Estoy molesto por cómo me hablaron.
+56,Enojo,No entiendo por qué me provocan a propósito.
+57,Enojo,Me da rabia no poder cambiar las cosas.
+58,Enojo,Estoy harto de ser el que siempre cede.
+59,Enojo,Siento que me usan y eso me molesta.
+60,Enojo,Estoy enojado porque no me escuchan.
+61,Enojo,No tolero la falta de compromiso.
+62,Enojo,Estoy frustrado con mis propios errores.
+63,Enojo,Me molesta que se aprovechen de mí.
+64,Enojo,Siento rabia por dentro aunque no lo demuestre.
+65,Enojo,Estoy irritado por la falta de empatía.
+66,Enojo,Odio cuando minimizan mis emociones.
+67,Enojo,Estoy molesto por cómo terminó todo.
+68,Enojo,Siento enojo con las personas que no cumplen su palabra.
+69,Enojo,Estoy frustrado con el sistema y su injusticia.
+70,Enojo,Me da coraje cuando ignoran mi esfuerzo.
+71,Enojo,Estoy enojado y no quiero hablar con nadie.
+72,Enojo,Siento un enojo profundo que no sé cómo manejar.
+73,Enojo,"Estoy molesto, no quiero discutir más."
+74,Felicidad,"Hoy fue un día increíble, todo salió bien."
+75,Felicidad,"Me siento en paz, las cosas están mejorando."
+76,Felicidad,Estoy orgulloso de mí mismo por lo que logré.
+77,Felicidad,"Amo pasar tiempo con mis amigos, me hace feliz."
+78,Felicidad,Qué bonito es cuando la vida te sonríe.
+79,Felicidad,Siento una alegría inmensa al ver a mi familia.
+80,Felicidad,Hoy me levanté con mucha energía positiva.
+81,Felicidad,Estoy agradecido por todo lo bueno que tengo.
+82,Felicidad,Logré una meta que me propuse hace mucho.
+83,Felicidad,Me siento afortunado de tener personas que me quieren.
+84,Felicidad,La música me pone de buen humor.
+85,Felicidad,Hoy disfruté cada momento del día.
+86,Felicidad,Siento una calma interior muy agradable.
+87,Felicidad,Estoy feliz de poder ayudar a los demás.
+88,Felicidad,Ver sonreír a los que amo me alegra el corazón.
+89,Felicidad,Disfruté una tarde perfecta con mi familia.
+90,Felicidad,Estoy lleno de optimismo hoy.
+91,Felicidad,Aprecio las pequeñas cosas de la vida.
+92,Felicidad,Me encanta cuando todo fluye sin problemas.
+93,Felicidad,Siento mucha motivación para seguir adelante.
+94,Felicidad,Hoy todo parece más bonito.
+95,Felicidad,Me siento tranquilo y contento.
+96,Felicidad,Estoy disfrutando el presente.
+97,Felicidad,Siento felicidad al ver mi progreso.
+98,Felicidad,Estoy satisfecho con lo que he logrado.
+99,Felicidad,Hoy me reí hasta que me dolió el estómago.
+100,Felicidad,Me hace feliz ver a otros felices.
+101,Felicidad,Estoy emocionado por lo que viene.
+102,Felicidad,Me siento libre y en armonía.
+103,Felicidad,Siento gratitud por este momento.
+104,Felicidad,Estoy disfrutando mi vida sin estrés.
+105,Felicidad,Hoy me siento pleno.
+106,Felicidad,Tengo motivos para sonreír.
+107,Felicidad,Estoy rodeado de buenas vibras.
+108,Felicidad,Me siento orgulloso de mi camino.
+109,Felicidad,Disfruté mucho de una conversación sincera.
+110,Felicidad,Siento paz en mi corazón.
+111,Felicidad,Estoy motivado a seguir creciendo.
+112,Felicidad,Me alegra compartir tiempo con mis seres queridos.
+113,Felicidad,Hoy fue un día lleno de risas.
+114,Felicidad,Siento esperanza por el futuro.
+115,Felicidad,Estoy disfrutando cada segundo.
+116,Felicidad,Me encanta sentir esta energía positiva.
+117,Felicidad,Hoy me siento más vivo que nunca.
+118,Felicidad,Siento que todo tiene sentido.
+119,Felicidad,Estoy contento con quién soy.
+120,Felicidad,Hoy me siento agradecido y feliz.
+121,Felicidad,Me hace feliz ver mis logros reflejados.
+122,Felicidad,Estoy disfrutando las cosas simples.
+123,Felicidad,Hoy me siento inspirado.
+124,Felicidad,Me alegra ver cómo las cosas mejoran.
+125,Felicidad,Estoy lleno de entusiasmo.
+126,Felicidad,Me gusta cómo está yendo mi vida.
+127,Felicidad,Siento alegría al escuchar mi canción favorita.
+128,Felicidad,Estoy feliz por los pequeños avances.
+129,Felicidad,Hoy me siento pleno emocionalmente.
+130,Felicidad,Tengo un buen presentimiento.
+131,Felicidad,Estoy viviendo un momento hermoso.
+132,Felicidad,Siento calma y satisfacción interior.
+133,Felicidad,Estoy disfrutando del presente sin preocupaciones.
+134,Felicidad,Hoy todo parece estar en armonía.
+135,Felicidad,Estoy feliz de haber superado mis miedos.
+136,Felicidad,Siento una gran energía positiva.
+137,Felicidad,Estoy agradecido por este día tan bueno.
+138,Felicidad,Me encanta esta sensación de bienestar.
+139,Felicidad,Hoy todo salió mejor de lo esperado.
+140,Felicidad,Siento felicidad por estar rodeado de amor.
+141,Felicidad,Estoy satisfecho conmigo mismo.
+142,Felicidad,Disfruto de los pequeños logros diarios.
+143,Felicidad,Hoy fue un día lleno de buenas noticias.
+144,Felicidad,Estoy feliz por mi crecimiento personal.
+145,Felicidad,Siento alegría al compartir con los demás.
+146,Felicidad,Me siento bendecido y afortunado.
+147,Gratitud,"Gracias por escucharme, de verdad lo necesitaba."
+148,Gratitud,Aprecio mucho lo que hiciste por mí hoy.
+149,Gratitud,"No todos se toman el tiempo de entenderte, gracias."
+150,Gratitud,Estoy agradecido por tener gente buena cerca.
+151,Gratitud,"Valoro mucho tu apoyo, significa demasiado."
+152,Gratitud,Gracias por estar ahí cuando más te necesité.
+153,Gratitud,Me siento afortunado por tenerte en mi vida.
+154,Gratitud,Agradezco cada momento compartido contigo.
+155,Gratitud,Gracias por preocuparte por mí.
+156,Gratitud,Estoy muy agradecido por lo que tengo.
+157,Gratitud,Valoro tus palabras más de lo que imaginas.
+158,Gratitud,Gracias por hacerme sentir importante.
+159,Gratitud,Aprecio cada consejo que me das.
+160,Gratitud,Estoy agradecido por tu paciencia.
+161,Gratitud,Gracias por motivarme a seguir adelante.
+162,Gratitud,Agradezco tus pequeños gestos de cariño.
+163,Gratitud,Gracias por tu comprensión.
+164,Gratitud,Me alegra saber que puedo contar contigo.
+165,Gratitud,Estoy agradecido por la oportunidad que me diste.
+166,Gratitud,Gracias por confiar en mí.
+167,Gratitud,Valoro mucho tu amistad.
+168,Gratitud,Estoy agradecido por tu tiempo.
+169,Gratitud,Gracias por hacerme reír cuando lo necesito.
+170,Gratitud,Aprecio todo lo que haces por mí.
+171,Gratitud,Estoy agradecido por los buenos momentos.
+172,Gratitud,Gracias por acompañarme en los momentos difíciles.
+173,Gratitud,Aprecio cada detalle que tienes conmigo.
+174,Gratitud,Gracias por estar presente en mi vida.
+175,Gratitud,Estoy agradecido por las personas que me rodean.
+176,Gratitud,Gracias por ayudarme sin esperar nada a cambio.
+177,Gratitud,Valoro tus esfuerzos y tu apoyo constante.
+178,Gratitud,Estoy agradecido por tu sinceridad.
+179,Gratitud,Gracias por creer en mí cuando yo no podía.
+180,Gratitud,Aprecio cada palabra amable tuya.
+181,Gratitud,Gracias por enseñarme a ser mejor.
+182,Gratitud,Estoy agradecido por tener salud y amor.
+183,Gratitud,Gracias por tu compañía constante.
+184,Gratitud,Aprecio tu energía positiva.
+185,Gratitud,Gracias por ser parte de mi crecimiento.
+186,Gratitud,Estoy agradecido por este día tan bonito.
+187,Gratitud,Gracias por compartir tu sabiduría.
+188,Gratitud,Aprecio tu paciencia y comprensión.
+189,Gratitud,Gracias por estar cuando más lo necesito.
+190,Gratitud,Estoy agradecido por tener un techo y comida.
+191,Gratitud,Gracias por tus consejos sabios.
+192,Gratitud,Aprecio las oportunidades que la vida me da.
+193,Gratitud,Gracias por los recuerdos felices.
+194,Gratitud,Estoy agradecido por el cariño que recibo.
+195,Gratitud,Gracias por tu generosidad.
+196,Gratitud,Valoro tu presencia en mi vida.
+197,Gratitud,Gracias por los pequeños momentos que alegran el día.
+198,Gratitud,Estoy agradecido por cada experiencia vivida.
+199,Gratitud,Gracias por tu apoyo constante.
+200,Gratitud,Aprecio cada sonrisa que compartimos.
+201,Gratitud,Gracias por ser tan amable conmigo.
+202,Gratitud,Estoy agradecido por mi familia.
+203,Gratitud,Gracias por tu amor incondicional.
+204,Gratitud,Aprecio la gente buena que me rodea.
+205,Gratitud,Gracias por escucharme sin juzgarme.
+206,Gratitud,Estoy agradecido por aprender de mis errores.
+207,Gratitud,Gracias por hacerme sentir valorado.
+208,Gratitud,Aprecio tus palabras de aliento.
+209,Gratitud,Gracias por darme esperanza.
+210,Gratitud,Estoy agradecido por esta oportunidad de crecer.
+211,Gratitud,Gracias por iluminar mis días.
+212,Gratitud,Aprecio las cosas simples de la vida.
+213,Gratitud,Gracias por tu compañía sincera.
+214,Gratitud,Estoy agradecido por cada amanecer.
+215,Gratitud,Gracias por ser una inspiración para mí.
+216,Gratitud,Aprecio el apoyo de quienes creen en mí.
+217,Gratitud,Gracias por todo lo bueno que llega a mi vida.
+218,Gratitud,Estoy agradecido por seguir aprendiendo.
